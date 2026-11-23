@@ -1,0 +1,12 @@
+,value
+data_file_sha256_12,e83ae4fbda01
+newest_quarter,Q2 FY27
+rows_used,93
+data_checks,"{'duplicate firm-quarters': 0, 'utilisation outside valid range': 0, 'margin outside valid range': 0, 'gaps in quarter sequence': 1}"
+rolling_model_rmse_bps,115.0
+rolling_naive_rmse_bps,133.2
+rolling_ratio,0.86
+windows_breaching_ratio,4 of 23
+util_effect_bps_all,"(-3.2, [-19.1, 12.8])"
+util_effect_bps_without_last_4q,"(-2.5, [-19.6, 14.6])"
+alerts,1

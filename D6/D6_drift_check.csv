@@ -1,0 +1,4 @@
+input,firm,value,train_mean,z
+util_change,Wipro,-0.2,0.12,-0.18
+rupee_change_pct,Wipro,1.0,1.02,-0.01
+hiring_last_q_pct,Wipro,0.37,0.92,-0.2
