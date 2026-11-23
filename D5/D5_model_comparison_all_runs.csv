@@ -1,0 +1,40 @@
+model,setting,validation_rmse,test_rmse
+0 Naive baseline,no change,103.9,111.5
+1 Linear regression,default,122.9,92.8
+2 Ridge,alpha=1,122.2,93.0
+2 Ridge,alpha=10,117.7,94.8
+2 Ridge,alpha=30,113.2,98.4
+2 Ridge,alpha=100,109.2,104.7
+2 Ridge,alpha=300,107.7,109.2
+3 Lasso,alpha=1,122.3,93.7
+3 Lasso,alpha=5,120.5,97.7
+3 Lasso,alpha=10,118.9,105.0
+3 Lasso,alpha=30,114.0,112.8
+3 Lasso,alpha=100,106.9,112.8
+4 Elastic Net,alpha=0.1,121.8,93.6
+4 Elastic Net,alpha=1,116.3,99.9
+4 Elastic Net,alpha=3,112.0,106.0
+4 Elastic Net,alpha=10,108.7,110.9
+4 Elastic Net,alpha=30,107.5,112.7
+5 Polynomial,utilisation squared,123.4,92.8
+6 Decision tree,max_depth=1,120.5,113.6
+6 Decision tree,max_depth=2,125.9,109.1
+6 Decision tree,max_depth=3,132.4,110.6
+6 Decision tree,max_depth=5,135.9,129.3
+7 Random forest,max_depth=2,114.4,109.1
+7 Random forest,max_depth=3,114.8,109.5
+7 Random forest,max_depth=None,114.7,109.8
+8 Gradient boosting,max_depth=1,137.7,111.2
+8 Gradient boosting,max_depth=2,151.8,113.3
+8 Gradient boosting,max_depth=3,158.2,122.4
+9 XGBoost,max_depth=1,123.4,110.8
+9 XGBoost,max_depth=2,146.0,110.9
+9 XGBoost,max_depth=3,154.6,111.4
+10 SVR,C=1,108.0,113.6
+10 SVR,C=10,108.1,109.3
+10 SVR,C=100,120.5,108.0
+10 SVR,C=1000,135.5,116.1
+11 KNN,k=3,136.0,110.6
+11 KNN,k=5,116.2,109.8
+11 KNN,k=10,109.7,109.5
+11 KNN,k=15,111.5,106.8

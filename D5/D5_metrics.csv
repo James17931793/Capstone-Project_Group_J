@@ -1,0 +1,7 @@
+rows,model,RMSE bps,RMSE 95% range,typical miss (MAE) bps,typical miss US$ mn,within 50 bps %,worst miss bps,direction right %
+Test (18),Naive,111.5,67 to 149,86.1,22.5,39,260,
+Test (18),Linear regression,92.8,55 to 122,68.6,17.9,39,202,83
+Validation (52),Naive,103.9,79 to 126,74.0,19.3,52,270,
+Validation (52),Linear regression,122.9,90 to 153,87.9,23.0,48,393,44
+All (70),Naive,105.9,84 to 125,77.1,20.1,49,270,
+All (70),Linear regression,115.9,90 to 141,82.9,21.7,46,393,54

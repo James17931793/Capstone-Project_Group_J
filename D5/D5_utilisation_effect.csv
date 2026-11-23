@@ -1,0 +1,8 @@
+data used,rows,bps per point,low,high
+"All four firms, FY15-FY27",103,24.6,8.7,40.6
+"All four firms, without FY21-FY23",76,-4.6,-24.6,15.5
+Without Infosys,73,14.9,-5.2,35.0
+Without Wipro,53,41.8,18.0,65.6
+Wipro only,50,14.9,-7.9,37.8
+"Wipro only, without FY21-FY23",38,-15.7,-41.1,9.6
+Same-quarter effect (linear model),93,-3.2,-19.1,12.8

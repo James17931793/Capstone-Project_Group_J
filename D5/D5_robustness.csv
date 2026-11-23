@@ -1,0 +1,11 @@
+change,test RMSE bps
+Linear regression as built,92.8
+Naive baseline,111.5
+Train without FY21-FY23,94.2
+Train on Wipro only,91.2
+Train without Wipro,147.8
+Train without Infosys,90.1
+Remove the utilisation input,93.2
+Remove the one-off input,109.7
+One-off flag not known at prediction time,110.1
+Utilisation measured with +/-0.5 pt noise (500 runs),91.3 to 94.7
