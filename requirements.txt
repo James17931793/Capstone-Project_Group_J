@@ -1,0 +1,9 @@
+# Project MarginSpring - Python packages used for D3-D6 (tested with Python 3.13).
+# Google Colab already has most of these; for a local run:  pip install -r requirements.txt
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+statsmodels==0.15.0
+xgboost==3.4.1
+matplotlib==3.11.2
+openpyxl==3.1.5
